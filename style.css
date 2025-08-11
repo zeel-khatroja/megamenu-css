@@ -92,3 +92,39 @@ ul li:hover .menu {
     color: crimson;
     border-bottom: 1px solid black;
 }
+
+
+
+
+.content{
+    width: 100%;
+    position: absolute;
+    top: 50%;
+
+    text-align:left;
+    color: white;
+}
+.content h1{
+    font-size: 70px;
+    margin-top: 80px;
+    transition: 0.5s;
+}
+h1:hover{
+    color: black;
+
+    
+}
+button{
+    width: 200px;
+    height: 50px;
+    border-radius: 20px;
+    color:balck;
+    line-height: 10px;
+    font-size: 15px;
+    transition: 0.5s;
+    
+}
+button:hover{
+    background-color: black;
+    color: pink;
+}
